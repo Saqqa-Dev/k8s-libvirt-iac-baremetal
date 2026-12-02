@@ -52,8 +52,9 @@ KVM Network Bridge (br0): Şirket ağındaki diğer bilgisayarların, bu sunucu 
 Aşama 1 (Terraform & Cloud-Init ile Altyapı): terraform fmt>terraform init>terrafom validate (plan) > terraform apply
 Aşama 1'in hedefi: terraform apply yazınca 3 VM kendiliğinden açılsın, sabit IP’leri olsun ve sen SSH ile girebilesin. Bunu altı küçük adıma bölüyoruz. Her adımın sonunda plan → apply → doğrula → commit yapacaksın.
 
-Adım	Ne kurulacak	Okunacak kaynak
+Adım	Ne kurulacak	Okunacak kaynak (>>terraform fmt/init/plan/apply<<)
 1.1	Provider + terraform init	Registry: provider ana sayfası
+<<<<<<< HEAD
 dmacvicar/libvirt >>> https://registry.terraform.io/providers/dmacvicar/libvirt/latest/docs  ( # uri = "qemu:///system")
 Version constraints >>>  Hashicorp Developer >> Version constraints  > https://developer.hashicorp.com/terraform/language/v1.16.x/expressions/version-constraints
 1.2	Sanal ağ (192.168.100.0/24)	Registry: libvirt_network
